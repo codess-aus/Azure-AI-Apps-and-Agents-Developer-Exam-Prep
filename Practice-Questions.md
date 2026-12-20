@@ -2,6 +2,7 @@ You are deploying an Azure OpenAl in Foundry Models service.
 You plan to use your own data in the models you will deploy. 
 You need to ensure that the model can index your data sources. 
 Which additional Azure service should you deploy? 
+
 A. Azure Al Search 
 e This answer is correct 
 O 
